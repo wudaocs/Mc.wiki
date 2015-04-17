@@ -4,13 +4,13 @@ buildscript {
     repositories {
         mavenCentral()
     }
-    dependencies {
-        classpath 'com.android.tools.build:gradle:1.0.0'
-    }
-}
+     dependencies {
+         classpath 'com.android.tools.build:gradle:1.0.0'
+     }
+ }
 
 allprojects {
-    repositories {
-        mavenCentral()
-    }
+     repositories {
+         mavenCentral()
+     }
 }
